@@ -1,1 +1,1 @@
-CYBERHAX{username-pivot-master}
+CYBERHAX{username_pivot_master}
